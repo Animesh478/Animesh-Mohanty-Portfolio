@@ -42,23 +42,46 @@ export const whatIBuild = [
 
 export const projects = [
   {
-    id: "cashvault-ai",
+    id: "finora-analytics",
     featured: true,
-    title: "CashVault \u2014 Expense & Financial Insights SaaS",
-    subtitle: "AI-powered full-stack expense tracker with payment integration",
+    title: "Finora Analytics",
+    subtitle: "Multi-tenant Expense & Financial Insights SaaS with AI Assistant",
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwxfHxmaW5hbmNlJTIwZGFzaGJvYXJkfGVufDB8fHxibGFja3wxNzc2ODcwODg5fDA&ixlib=rb-4.1.0&q=85",
     problem:
-      "Tracking personal and business expenses is fragmented \u2014 spreadsheets lack insights, and most trackers can\u2019t explain spending patterns or suggest optimizations in plain language.",
+      "Users struggle to interpret financial data and derive actionable insights from dashboards without intelligent assistance \u2014 raw charts don\u2019t explain trends, anomalies, or what to do next.",
     solution:
-      "A full-stack expense platform with JWT-auth, secure payment flows and a Gemini-powered AI layer that categorizes expenses and surfaces recommendations on demand. Deployed on AWS EC2 with a scalable Node + MySQL backend.",
+      "A full-stack SaaS dashboard with multi-tenant architecture, role-based access and a Gemini-powered AI assistant that delivers contextual insights \u2014 trends, anomalies and recommendations \u2014 directly on top of the analytics layer.",
     features: [
-      "JWT auth with token-based password reset via email",
-      "Gemini AI for expense categorization & recommendations",
-      "Cashfree payment integration with webhook verification",
-      "REST APIs, offset-based pagination, deployed on AWS EC2",
+      "Multi-tenant architecture with org-level data isolation",
+      "AI chat assistant (Gemini) for contextual insights & anomalies",
+      "JWT auth with role-based access control (RBAC)",
+      "File uploads, AWS EC2 + S3 deployment, responsive UI",
     ],
-    stack: ["React", "Node.js", "Express", "MySQL", "Gemini", "AWS EC2", "Cashfree", "JWT"],
+    stack: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Gemini",
+      "AWS EC2",
+      "AWS S3",
+      "JWT",
+    ],
+    liveUrl: "#",
+    githubUrl: "https://github.com/Animesh478/Full-Stack-SaaS-Application",
+  },
+  {
+    id: "cashvault",
+    featured: false,
+    title: "CashVault \u2014 Expense Tracker",
+    subtitle: "Full-stack MERN expense tracker with AI categorization",
+    image:
+      "https://images.pexels.com/photos/9169180/pexels-photo-9169180.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    description:
+      "Full-stack expense tracker with JWT auth, token-based password reset via email, offset-based pagination, Gemini-based expense categorization and Cashfree payments with webhook verification. Deployed on AWS EC2.",
+    stack: ["Node.js", "Express", "MySQL", "Gemini", "Cashfree", "AWS EC2", "JWT"],
     liveUrl: "#",
     githubUrl: "https://github.com/Animesh478",
   },
