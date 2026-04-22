@@ -1,15 +1,19 @@
-// Mock data for the portfolio - to be replaced by backend later
+// Real data for Animesh Mohanty's portfolio
+// (Resume, email, socials are real. AI assistant responses are mocked per spec.)
 
 export const personalInfo = {
   name: "Animesh Mohanty",
   title: "Frontend Developer | MERN Stack | AI-powered SaaS",
   tagline:
     "I build scalable SaaS applications with AI-powered insights and modern web technologies.",
-  email: "animesh.mohanty@example.com",
-  github: "https://github.com/animeshmohanty",
-  linkedin: "https://linkedin.com/in/animeshmohanty",
-  resumeUrl: "#", // placeholder — user will provide real resume PDF
+  email: "animeshmohanty.am@gmail.com",
+  phone: "+91 96928 50575",
+  github: "https://github.com/Animesh478",
+  linkedin: "https://www.linkedin.com/in/animesh-mohanty/",
+  resumeUrl:
+    "https://customer-assets.emergentagent.com/job_frontend-ai-systems/artifacts/2nj74jmr_Animesh%20Mohanty_Resume.pdf",
   availability: "Open to opportunities",
+  location: "Hyderabad, India",
 };
 
 export const whatIBuild = [
@@ -25,77 +29,64 @@ export const whatIBuild = [
     iconKey: "Sparkles",
     title: "AI-powered Systems",
     description:
-      "Integrating Gemini and LLMs into product workflows — chat assistants, insight generation, smart automation and classification.",
+      "Integrating Gemini and LLMs into product workflows \u2014 expense categorization, chat assistants and intelligent recommendations.",
   },
   {
     id: 3,
     iconKey: "ShieldCheck",
     title: "Secure Full-stack Apps",
     description:
-      "JWT, RBAC, encrypted storage and AWS-deployed backends. Building systems that are fast, scalable and production-safe.",
+      "JWT auth, RBAC, webhook-verified payments and AWS-deployed backends \u2014 built for production safety and scale.",
   },
 ];
 
 export const projects = [
   {
-    id: "expense-ai",
+    id: "cashvault-ai",
     featured: true,
-    title: "Expense & Financial Insights SaaS",
-    subtitle: "AI-powered multi-tenant finance dashboard",
+    title: "CashVault \u2014 Expense & Financial Insights SaaS",
+    subtitle: "AI-powered full-stack expense tracker with payment integration",
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwxfHxmaW5hbmNlJTIwZGFzaGJvYXJkfGVufDB8fHxibGFja3wxNzc2ODcwODg5fDA&ixlib=rb-4.1.0&q=85",
     problem:
-      "Finance teams lacked a unified way to track, analyze and forecast expenses across multiple business units — reports were static and insights were buried in spreadsheets.",
+      "Tracking personal and business expenses is fragmented \u2014 spreadsheets lack insights, and most trackers can\u2019t explain spending patterns or suggest optimizations in plain language.",
     solution:
-      "A multi-tenant SaaS dashboard with per-org data isolation, plugged into a Gemini-powered chat assistant that surfaces spending anomalies, category breakdowns and forecasts on demand.",
+      "A full-stack expense platform with JWT-auth, secure payment flows and a Gemini-powered AI layer that categorizes expenses and surfaces recommendations on demand. Deployed on AWS EC2 with a scalable Node + MySQL backend.",
     features: [
-      "Multi-tenant architecture with org-level isolation",
-      "AI chat assistant (Gemini) for natural-language insights",
-      "Stripe-based subscription & payment integration",
-      "AWS EC2 + S3 deployment with CI/CD",
+      "JWT auth with token-based password reset via email",
+      "Gemini AI for expense categorization & recommendations",
+      "Cashfree payment integration with webhook verification",
+      "REST APIs, offset-based pagination, deployed on AWS EC2",
     ],
-    stack: ["React", "Node.js", "Express", "MongoDB", "Gemini", "AWS", "Stripe"],
+    stack: ["React", "Node.js", "Express", "MySQL", "Gemini", "AWS EC2", "Cashfree", "JWT"],
     liveUrl: "#",
-    githubUrl: "#",
-  },
-  {
-    id: "cashvault",
-    featured: false,
-    title: "CashVault",
-    subtitle: "Full-stack personal expense tracker",
-    image:
-      "https://images.pexels.com/photos/9169180/pexels-photo-9169180.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    description:
-      "A clean MERN expense tracker with budgets, category analytics and monthly reports. Focus on minimal UI and speed.",
-    stack: ["React", "Express", "MongoDB", "JWT", "Tailwind"],
-    liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Animesh478",
   },
   {
     id: "devcuisine",
     featured: false,
     title: "DevCuisine",
-    subtitle: "Food delivery platform",
+    subtitle: "Food delivery frontend application",
     image:
       "https://images.unsplash.com/photo-1654764449734-bc2d2a2cece2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxmb29kJTIwZGVsaXZlcnklMjBhcHB8ZW58MHx8fGJsYWNrfDE3NzY4NzA4OTd8MA&ixlib=rb-4.1.0&q=85",
     description:
-      "End-to-end food delivery app with restaurant discovery, cart flows, order tracking, and admin panel for vendors.",
-    stack: ["React", "Redux", "Node.js", "MongoDB", "Socket.io"],
+      "Responsive food delivery UI with complex cart & order flows managed via Redux Toolkit, React Router navigation, and unit-tested components using Jest and React Testing Library.",
+    stack: ["React", "Redux Toolkit", "Tailwind CSS", "React Router", "Jest", "RTL"],
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Animesh478",
   },
   {
     id: "wodc",
     featured: false,
-    title: "WODC Dashboard",
-    subtitle: "Developer community dashboard",
+    title: "WODC \u2014 Project Management System",
+    subtitle: "Multi-district government projects dashboard",
     image:
       "https://images.unsplash.com/photo-1607705703571-c5a8695f18f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxkZXZlbG9wZXIlMjBkYXNoYm9hcmR8ZW58MHx8fGJsYWNrfDE3NzY4NzA5MDF8MA&ixlib=rb-4.1.0&q=85",
     description:
-      "Community dashboard for events, members and content — with RBAC admin flows, analytics and dark-first UI.",
-    stack: ["React", "TypeScript", "Node.js", "PostgreSQL"],
+      "Frontend application for tracking multi-district government projects \u2014 milestone monitoring, fund allocation, dynamic validated forms, and frontend RBAC across user roles.",
+    stack: ["React", "REST APIs", "RBAC", "Dynamic Forms"],
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Animesh478",
   },
 ];
 
@@ -103,45 +94,68 @@ export const skills = [
   {
     category: "Frontend",
     iconKey: "Monitor",
-    items: ["React.js", "JavaScript", "TypeScript", "Redux", "Tailwind CSS", "Vite"],
+    items: [
+      "React.js",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "Redux Toolkit",
+      "React Router",
+      "Tailwind CSS",
+    ],
   },
   {
     category: "Backend",
     iconKey: "Server",
-    items: ["Node.js", "Express.js", "REST APIs", "JWT", "MongoDB", "RBAC"],
+    items: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT Auth",
+      "RBAC",
+      "MongoDB / MySQL",
+    ],
   },
   {
-    category: "Cloud & DevOps",
+    category: "Cloud & Integrations",
     iconKey: "Cloud",
-    items: ["AWS EC2", "AWS S3", "CI/CD", "Docker basics"],
+    items: [
+      "AWS EC2",
+      "AWS S3",
+      "Cashfree Payments",
+      "Gemini AI API",
+      "Webhook handling",
+    ],
   },
   {
     category: "Tools & Testing",
     iconKey: "Wrench",
-    items: ["Git", "GitHub", "Jest", "Vite", "Postman", "Figma"],
+    items: ["Git & GitHub", "Jest", "React Testing Library", "Postman", "Vite", "VS Code"],
   },
 ];
 
 export const experience = [
   {
     id: 1,
-    role: "Frontend Developer",
-    company: "Exner Technologies",
-    period: "2023 — Present",
+    role: "Frontend + Backend-capable (MERN) Developer",
+    company: "Exner Technologies Pvt Ltd",
+    location: "Hyderabad",
+    period: "Jun 2024 \u2014 Present",
     bullets: [
-      "Built scalable React applications used by enterprise clients, focused on performance and accessibility.",
-      "Integrated REST APIs, handled complex state with Redux, and optimized render cycles to cut load time by ~40%.",
-      "Collaborated on design systems and reusable component libraries across multiple product teams.",
+      "Developed responsive, scalable React.js interfaces and reusable component libraries that improved development efficiency across product teams.",
+      "Integrated REST APIs with Axios/Fetch and managed complex workflows using Redux Toolkit for predictable state.",
+      "Optimized component design to cut unnecessary re-renders by ~20%, improving runtime performance.",
+      "Collaborated in Agile sprints with backend teams to deliver end-to-end features and ensure cross-browser stability.",
     ],
   },
   {
     id: 2,
     role: "Assistant Manager",
     company: "Indian Bank",
-    period: "2020 — 2023",
+    location: "Odisha",
+    period: "Oct 2020 \u2014 Dec 2023",
     bullets: [
-      "Worked on data analysis workflows and internal tooling for complex banking systems.",
-      "Built a strong foundation in process design, risk thinking and stakeholder communication.",
+      "Conducted financial analysis and risk assessment on loan applications, handling complex data-driven workflows.",
+      "Worked with enterprise-grade banking systems and regulatory processes \u2014 strengthening analytical and problem-solving skills that now shape how I approach product edge-cases.",
     ],
   },
 ];
@@ -155,14 +169,14 @@ export const samplePrompts = [
 
 export const mockAIResponses = {
   "Analyze my expenses":
-    "Based on the sample dataset, ~38% of spend is on SaaS subscriptions, 24% on infrastructure (AWS), and 18% on payroll-adjacent tools. Two subscriptions overlap in functionality — consolidating them could save ~$220/mo.",
+    "Based on the sample dataset, ~38% of spend is on SaaS subscriptions, 24% on infrastructure (AWS), and 18% on payroll-adjacent tools. Two subscriptions overlap in functionality \u2014 consolidating them could save ~$220/mo.",
   "Suggest optimizations":
     "Three quick wins: (1) move cold storage to S3 IA to reduce AWS spend ~15%, (2) cancel the duplicate CRM seat, (3) negotiate annual billing on your top 2 tools for ~10% off.",
   "Summarize last month":
     "Last month: total spend was slightly below budget (-4.2%). Infra costs spiked mid-month due to a traffic event. All recurring payments cleared successfully.",
   "Forecast next quarter":
-    "Projected Q-over-Q growth in spend is ~7% driven by hiring and infra scaling. If current usage patterns hold, expect a breach of the infra sub-budget by week 9 — recommend pre-emptive review.",
+    "Projected Q-over-Q growth in spend is ~7% driven by hiring and infra scaling. If current usage patterns hold, expect a breach of the infra sub-budget by week 9 \u2014 recommend pre-emptive review.",
 };
 
 export const defaultAIResponse =
-  "This is a demo assistant. Try one of the sample prompts to see how an AI-powered insights layer could work inside a SaaS product.";
+  "This is a demo assistant showcasing the AI integration pattern Animesh built into CashVault using the Gemini API. Try one of the sample prompts above.";

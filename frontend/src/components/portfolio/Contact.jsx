@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Mail, Github, Linkedin, Send, MapPin } from "lucide-react";
+import { Mail, Github, Linkedin, Send, MapPin, Phone } from "lucide-react";
 import { Button } from "../ui/button";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
@@ -82,7 +82,7 @@ const Contact = () => {
                   <div className="text-xs font-mono text-zinc-500 uppercase tracking-wider">
                     GitHub
                   </div>
-                  <div className="text-zinc-100 text-sm">@animeshmohanty</div>
+                  <div className="text-zinc-100 text-sm">@Animesh478</div>
                 </div>
               </div>
             </a>
@@ -109,13 +109,27 @@ const Contact = () => {
             <div className="rounded-2xl border border-zinc-800 bg-zinc-950/60 p-5">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center">
+                  <Phone className="w-4 h-4 text-zinc-400" />
+                </div>
+                <div>
+                  <div className="text-xs font-mono text-zinc-500 uppercase tracking-wider">
+                    Phone
+                  </div>
+                  <div className="text-zinc-100 text-sm">{personalInfo.phone}</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-950/60 p-5">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center">
                   <MapPin className="w-4 h-4 text-zinc-400" />
                 </div>
                 <div>
                   <div className="text-xs font-mono text-zinc-500 uppercase tracking-wider">
                     Based in
                   </div>
-                  <div className="text-zinc-100 text-sm">India • Remote-friendly</div>
+                  <div className="text-zinc-100 text-sm">Hyderabad, India • Remote-friendly</div>
                 </div>
               </div>
             </div>
